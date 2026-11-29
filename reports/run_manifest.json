@@ -1,0 +1,102 @@
+{
+  "samples": [
+    {
+      "sample": "c1",
+      "id": "SRR3414635",
+      "condition": "control",
+      "read_count": 20956475,
+      "fastq_md5": "a306ecf88dec696cea260caa61705556"
+    },
+    {
+      "sample": "c2",
+      "id": "SRR3414636",
+      "condition": "control",
+      "read_count": 20307147,
+      "fastq_md5": "f13a3424fe8c5678f611a870a92b5ea9"
+    },
+    {
+      "sample": "c3",
+      "id": "SRR3414637",
+      "condition": "control",
+      "read_count": 20385570,
+      "fastq_md5": "420ab8e6a437987f7f9869eb3be65fb1"
+    },
+    {
+      "sample": "r1",
+      "id": "SRR3414629",
+      "condition": "reprogrammed",
+      "read_count": 21106089,
+      "fastq_md5": "e79f5411f53bef1b8bfd42350b431483"
+    },
+    {
+      "sample": "r2",
+      "id": "SRR3414630",
+      "condition": "reprogrammed",
+      "read_count": 15244711,
+      "fastq_md5": "17798afba91a7f917e549157b0f08ac7"
+    },
+    {
+      "sample": "r3",
+      "id": "SRR3414631",
+      "condition": "reprogrammed",
+      "read_count": 24244069,
+      "fastq_md5": "71d302bfe6ad8738639cdd01a0262054"
+    }
+  ],
+  "reference": {
+    "url": "https://genome-idx.s3.amazonaws.com/hisat/mm10_genome.tar.gz",
+    "archive_sha256": "65130b97b801ff6779ad42b3da5d401f311887a2e2adb8a1d97731912fc1826d",
+    "files": [
+      {
+        "file": "reference/mm10/genome.8.ht2",
+        "bytes": 8,
+        "sha256": "7c9fa136d4413fa6173637e883b6998d32e1d675f88cddff9dcbcf331820f4b8"
+      },
+      {
+        "file": "reference/mm10/genome.5.ht2",
+        "bytes": 1165549977,
+        "sha256": "536419cc1559dd523cff5cede9fa5c2739822bd5691f7433263be3290d2bbebf"
+      },
+      {
+        "file": "reference/mm10/genome.7.ht2",
+        "bytes": 8,
+        "sha256": "7c9fa136d4413fa6173637e883b6998d32e1d675f88cddff9dcbcf331820f4b8"
+      },
+      {
+        "file": "reference/mm10/genome.6.ht2",
+        "bytes": 675339278,
+        "sha256": "6c96ee8b0bfd952065d87cda96ca59c480eab40fd0973458d5bc7483076b3ffa"
+      },
+      {
+        "file": "reference/mm10/genome.4.ht2",
+        "bytes": 663195875,
+        "sha256": "2b6a0fa08738986f2e3e99f29dc2f2bd21dba97a2df2e304702de25d5a73f3a8"
+      },
+      {
+        "file": "reference/mm10/genome.3.ht2",
+        "bytes": 6119,
+        "sha256": "41fd6623e8edb20f12d782bf612f5b8484f1d99d2db4544d440aa5072e37b741"
+      },
+      {
+        "file": "reference/mm10/genome.1.ht2",
+        "bytes": 888464725,
+        "sha256": "e32f5d15e46c6368407787cb28fef50282aeae27235e18fe7babc08439df1606"
+      },
+      {
+        "file": "reference/mm10/genome.2.ht2",
+        "bytes": 663195880,
+        "sha256": "81bef56d46c274e4b617f4143e7c594030da35bd852dc02f7c3bc2284b7e7e34"
+      }
+    ]
+  },
+  "annotation_sha256": "e6c9704cb5832b8a1c71431ecac9ea30057377c72cdc9a12dc5d0405ab066d5a",
+  "versions": {
+    "HISAT2": "/Users/franceballin/Documents/New project 3/hw3_rna_seq/tools/hisat2-native/bin/hisat2-align-s version 2.2.3\n64-bit\nBuilt on VM-8b0b7afd3b\nMon Sep  7 00:30:36 GMT 2026\nCompiler: arm64-apple-darwin20.0: error: linker command failed with exit code 1 (use -v to see invocation)\nOptions: -O3   -funroll-loops -g3 -std=c++11\nSizeof {int, long, long long, void*, size_t, off_t}: {4, 8, 8, 8, 8, 8}",
+    "FastQC": "FastQC v0.12.1",
+    "HTSeq": "2.0.9",
+    "Python": "3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, 10:07:17) [Clang 14.0.6 ]",
+    "pysam": "0.24.1"
+  },
+  "counts_sha256": "eb738fd0b6de7d2151f6c7d2f3d49e4ef0f579c06b304f2f1b4a7af8f275aef7",
+  "info_sha256": "79ed7d98a0dd0aa1410ddfa016440781eeb5009a0efc52632440e38997b07bb2"
+}

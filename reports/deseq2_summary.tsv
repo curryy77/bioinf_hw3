@@ -1,0 +1,15 @@
+metric	value
+all_genes	55401
+nonzero_genes	31104
+genes_with_pvalue	31101
+genes_with_padj	20115
+significant_FDR_001	6747
+up_in_reprogrammed	3848
+down_in_reprogrammed	2899
+all_zero_genes	24297
+nonzero_without_pvalue	3
+independently_filtered	10986
+mean_within_group_distance	22.0674836949854
+mean_between_group_distance	82.9232330457194
+PC1_percent	99.4
+PC2_percent	0.2

@@ -1,0 +1,3 @@
+set	input_genes	genes_with_GO	coverage_percent
+DESeq2_background	20115	15359	76.355953268705
+DESeq2_significant	6747	6378	94.5309026233882

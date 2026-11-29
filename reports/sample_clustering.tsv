@@ -1,0 +1,7 @@
+sample	condition	cluster
+c1	control	1
+c2	control	1
+c3	control	1
+r1	reprogrammed	2
+r2	reprogrammed	2
+r3	reprogrammed	2

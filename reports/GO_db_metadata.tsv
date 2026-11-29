@@ -1,0 +1,11 @@
+name	value
+GOSOURCENAME	Gene Ontology
+GOSOURCEURL	http://current.geneontology.org/ontology/go-basic.obo
+GOSOURCEDATE	2025-07-22
+Db type	GODb
+package	AnnotationDbi
+DBSCHEMA	GO_DB
+GOEGSOURCEDATE	2025-Sep24
+GOEGSOURCENAME	Entrez Gene
+GOEGSOURCEURL	ftp://ftp.ncbi.nlm.nih.gov/gene/DATA
+DBSCHEMAVERSION	2.1

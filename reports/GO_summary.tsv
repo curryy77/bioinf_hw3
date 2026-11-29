@@ -1,0 +1,10 @@
+query	ontology	significant_terms_FDR005
+all	BP	1006
+down	BP	1422
+up	BP	316
+all	CC	114
+down	CC	160
+up	CC	82
+all	MF	117
+down	MF	135
+up	MF	67
